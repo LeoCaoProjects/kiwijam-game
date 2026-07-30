@@ -1,32 +1,16 @@
-# Between Us
+<p align="center">
+  <img src="source-assets/images/itch-banner.png" alt="Between Us" width="600">
+</p>
 
-> *"Two lovers wake up in the same world but not the same reality.*
->
-> *What's solid on your screen might not be solid for them. What
-> blocks their path might be invisible to yours. The only way through
-> is to talk, to trust what the other person tells you, even when you
-> can't see it yourself.*
->
-> *Between Us is a short platformer for two players about two minds
-> trying to stay close. Six chapters, one love story, with something
-> stranger folding underneath.*
->
-> *You'll need a friend for this one. Neither of you can finish it
-> alone."*
+<p align="center">
+  Created in 48 hours for KiwiJam 2026, New Zealand's annual game jam. The theme was <strong>Entanglement</strong>.
+</p>
 
-Created in 48 hours for KiwiJam 2026, New Zealand's annual game jam.
-The theme was **Entanglement**.
+<p align="center">
+  <a href="https://leocaoprojects.itch.io/between-us"><img src="https://img.shields.io/badge/PLAY_ON_ITCH.IO-fa5c5c?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="Play on itch.io"></a>
+</p>
 
-[![Play on itch.io](https://img.shields.io/badge/PLAY_ON_ITCH.IO-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://leocaoprojects.itch.io/between-us)
-
-## About
-
-Between Us is a platform game for two people. You and your partner
-play through the same six chapters, but you each see a different
-version of the world.
-
-The platforms you stand on appear on your partner's screen instead
-of yours, so you have to talk and guide each other.
+<br>
 
 <p align="center">
   <img src="screenshots/player-one-view.png" width="49%" alt="Player 1">
@@ -35,22 +19,27 @@ of yours, so you have to talk and guide each other.
 
 <p align="center"><em>Player 1 sees one path on the left. Player 2 sees another on the right.</em></p>
 
-## Controls
+<br><br>
 
-- Move with `A` and `D`, or the left and right arrow keys
-- Jump with `W` or the up arrow key
-- Ping a location for your partner with left click
-- Place a temporary block with right click, or hover and press `E`
-- Reset both players with `R`
+<blockquote>
+<p align="center">
+  <em>"Two lovers wake up in the same world but not the same reality.</em>
+</p>
 
-## Built with
+<p align="center">
+  <em>What's solid on your screen might not be solid for them. What blocks their path might be invisible to yours. The only way through is to talk, to trust what the other person tells you, even when you can't see it yourself.</em>
+</p>
 
-- React
-- Phaser
-- Colyseus
-- Node.js
-- Vite
-- Tiled
+<p align="center">
+  <em>Between Us is a short platformer for two players about two minds trying to stay close. Six chapters, one love story, with something stranger folding underneath.</em>
+</p>
+
+<p align="center">
+  <em>You'll need a friend for this one. Neither of you can finish it alone."</em>
+</p>
+</blockquote>
+
+<br>
 
 ## Running locally
 
@@ -75,11 +64,47 @@ npm run dev
 Open `http://localhost:5173` in two browser windows. Create a lobby in
 one window, then join it from the other using the lobby code.
 
-## Credits
+## Contributors
 
-- Dan Martin: Music and sound effects
-- Leo Cao ([@LeoCaoProjects](https://github.com/LeoCaoProjects)): Developer
-- Fateh Bhular ([@fatehbhular](https://github.com/fatehbhular)): Designer
-- Shawn Lee ([@ShawnLeeyz](https://github.com/ShawnLeeyz)): Developer
-- Shyam Sharma: Narration and animation
-- Wei-Xiang Yong ([@LongNightOfSolace2552](https://github.com/LongNightOfSolace2552)): Developer and designer
+<table>
+  <tr>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <img src="source-assets/images/credits-dan.svg" width="72" height="72" alt="Dan Martin">
+      <p><a href="https://www.pinksharkmusic.com/dan-martin"><strong>Dan Martin</strong></a><br>Music &amp; sound effects</p>
+      <br>
+    </td>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <a href="https://github.com/LeoCaoProjects"><img src="https://github.com/LeoCaoProjects.png?size=160" width="72" height="72" alt="Leo Cao"></a>
+      <p><a href="https://github.com/LeoCaoProjects"><strong>Leo Cao</strong></a><br>Full stack development</p>
+      <br>
+    </td>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <a href="https://github.com/fatehbhular"><img src="https://github.com/fatehbhular.png?size=160" width="72" height="72" alt="Fateh Bhular"></a>
+      <p><a href="https://github.com/fatehbhular"><strong>Fateh Bhular</strong></a><br>Pixel art &amp; level art</p>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <a href="https://github.com/ShawnLeeyz"><img src="https://github.com/ShawnLeeyz.png?size=160" width="72" height="72" alt="Shawn Lee"></a>
+      <p><a href="https://github.com/ShawnLeeyz"><strong>Shawn Lee</strong></a><br>UI &amp; visual effects</p>
+      <br>
+    </td>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <img src="source-assets/images/credits-shyam.svg" width="72" height="72" alt="Shyam Sharma">
+      <p><a href="https://www.linkedin.com/in/shyam-sharma-103920362/"><strong>Shyam Sharma</strong></a><br>Narration &amp; animation</p>
+      <br>
+    </td>
+    <td align="center" valign="top" width="1000">
+      <br>
+      <a href="https://github.com/LongNightOfSolace2552"><img src="https://github.com/LongNightOfSolace2552.png?size=160" width="72" height="72" alt="Wei-Xiang Yong"></a>
+      <p><a href="https://github.com/LongNightOfSolace2552"><strong>Wei-Xiang Yong</strong></a><br>Level design &amp; physics</p>
+      <br>
+    </td>
+  </tr>
+</table>
